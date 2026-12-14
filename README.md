@@ -2,4 +2,4 @@
 
 https://zeianneee.github.io/ma1805-autumn-project/ 
 
-(Catching%20Jerry/index.html)
+[Catching Jerry](Catching%20Jerry/index.html)
